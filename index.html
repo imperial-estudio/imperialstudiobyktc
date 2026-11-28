@@ -421,6 +421,88 @@ a.btn{text-decoration:none}
   .ag-scroll{max-height:none}
 }
 
+/* =================== TEMA IMPERIAL (peluquería) =================== */
+body.tema-imperial{
+  --bg:#f7f4f5; --card:#fff; --ink:#241a27; --ink2:#4a3d4d; --muted:#7d6f80; --line:#ebe3e8;
+  --nav:#2b1631; --nav2:#3b2142; --accent:#6a2c63; --accent2:#f3e8f1; --oro:#c8a46b; --oro2:#e6d3b0;
+  --ok:#2f7d5b; --ok2:#e7f3ed; --info:#4f5d95; --info2:#eceefa; --warn:#b07a2a; --warn2:#f8efdf; --bad:#b4334d; --bad2:#f9e7ea;
+  --sh:0 1px 2px rgba(43,22,49,.05),0 6px 18px rgba(43,22,49,.06);
+  --serif:"Bodoni Moda","Didot","Bodoni 72",Georgia,serif;
+  font-family:"Jost",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+}
+.tema-imperial ::selection{background:var(--oro2)}
+.tema-imperial :focus-visible{outline:2px solid var(--oro);outline-offset:2px}
+
+/* barra lateral: berenjena con la corona en latón */
+.tema-imperial .nav{background:linear-gradient(180deg,#2f1836 0%,#24112a 100%);color:#c9b8cc}
+.tema-imperial .marca{gap:2px;margin:2px 0 16px;color:var(--oro);text-align:center;letter-spacing:0;font-weight:400}
+.tema-imperial .marca .corona{width:38px;height:38px}
+.tema-imperial .marca-n{font-family:var(--serif);font-size:15px;color:#f4ece3;line-height:1.05;margin-top:2px}
+.tema-imperial .marca-b{font-size:10px;color:var(--oro);letter-spacing:.06em;line-height:1.2;max-width:80px}
+.tema-imperial .nav .nb{color:#c9b8cc;border-radius:10px}
+.tema-imperial .nav .nb:hover{background:rgba(255,255,255,.06);color:#fff}
+.tema-imperial .nav .nb.on{background:rgba(200,164,107,.16);color:#f4e6cc;box-shadow:inset 3px 0 0 var(--oro)}
+.tema-imperial .nav .nb.on svg{color:var(--oro)}
+.tema-imperial .nav .badge{background:var(--oro);color:#2b1631}
+
+/* títulos en Bodoni */
+.tema-imperial .top{border-bottom-color:var(--line)}
+.tema-imperial .top h1{font-family:var(--serif);font-weight:500;font-size:27px;letter-spacing:0}
+.tema-imperial .mh h3,.tema-imperial .login h2{font-family:var(--serif);font-weight:500;font-size:22px}
+.tema-imperial .sec-t{font-family:var(--serif);font-weight:500;font-size:18px}
+.tema-imperial .kpi .l{font-weight:500}
+.tema-imperial .kpi .v{font-family:var(--serif);font-weight:500;font-size:28px;letter-spacing:0}
+.tema-imperial .uchip{border-color:var(--line)}
+.tema-imperial .demo-bar{background:#f3e8f1;color:#5a2a55;border-bottom-color:#e6d2e2}
+
+/* controles */
+.tema-imperial .btn{font-weight:500;border-radius:10px}
+.tema-imperial .btn.pri{background:var(--accent);border-color:var(--accent)}
+.tema-imperial .btn.pri:hover{filter:none;background:#7b3573}
+.tema-imperial .tabs button{font-weight:500}
+.tema-imperial .tabs button.on{background:var(--accent);border-color:var(--accent)}
+.tema-imperial .chips button{font-weight:500}
+.tema-imperial .cats button{font-weight:500}
+.tema-imperial .cats button.on{background:var(--accent);border-color:var(--accent)}
+.tema-imperial .ag-cita.est-confirmada .ag-e{color:var(--info)}
+.tema-imperial .chips button.on{background:var(--accent);color:#fff}
+.tema-imperial .inp:focus{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent2)}
+.tema-imperial .tbl th{text-transform:none;letter-spacing:0;font-size:12.5px;font-weight:500}
+.tema-imperial .tbl tr.click:hover td{background:#fbf8fa}
+.tema-imperial .tag{font-weight:600}
+.tema-imperial .prod b{font-weight:500}
+.tema-imperial .prod:hover{border-color:var(--oro2)}
+
+/* agenda */
+.tema-imperial .ag-head{background:#fff}
+.tema-imperial .ag-hc b{font-family:var(--serif);font-weight:500;font-size:16px}
+.tema-imperial .ag-cita{border-radius:8px}
+.tema-imperial .ag-cita b{font-weight:600}
+.tema-imperial .ag-cita .ag-e{text-transform:none;letter-spacing:0;font-size:11px;font-weight:600}
+.tema-imperial .ag-now,.tema-imperial .ag-now::before{background:var(--oro)}
+.tema-imperial .ag-slot:hover{background:#faf6f8}
+
+/* entrada: el momento de la marca */
+.tema-imperial .center{position:relative;overflow:hidden;background:radial-gradient(900px 520px at 50% -10%,#4a2450 0%,#2b1631 55%,#1f0f24 100%)}
+.tema-imperial .login{position:relative;max-width:400px;padding:34px 30px 22px;border:1px solid rgba(200,164,107,.35);box-shadow:0 30px 80px rgba(10,2,14,.45)}
+.tema-imperial .marca-login{display:flex;flex-direction:column;align-items:center;text-align:center;margin-bottom:10px;color:var(--oro)}
+.tema-imperial .marca-login .corona{width:54px;height:54px;margin-bottom:6px}
+.tema-imperial .marca-login h1{font-family:var(--serif);font-weight:500;font-size:34px;line-height:1.05;color:var(--ink);letter-spacing:0}
+.tema-imperial .marca-login span{font-size:13px;letter-spacing:.14em;color:#9a7a45;margin-top:6px}
+.tema-imperial .marca-login::after{content:'';width:46px;height:1px;background:var(--oro);margin-top:14px}
+.tema-imperial .login .btn.pri{background:var(--nav);border-color:var(--nav)}
+.tema-imperial .login .btn.pri:hover{background:#3b2142}
+.tema-imperial .firma{text-align:center;font-size:11.5px;color:var(--muted);margin-top:14px}
+@media (max-width:760px){
+  .tema-imperial .nav{background:#2b1631}
+  .tema-imperial .nav .nb.on{box-shadow:inset 0 2px 0 var(--oro)}
+}
+@media (max-width:700px){
+  .tema-imperial .top h1{font-size:23px}
+  .tema-imperial .marca-login h1{font-size:30px}
+}
+@media (prefers-reduced-motion:reduce){.tema-imperial *{transition:none!important}}
+
 </style>
 </head>
 <body>
@@ -829,7 +911,7 @@ async function buildSeed(nombre, adminPin, usuariosEjemplo, tipo = 'bar') {
   /* las contraseñas van aparte (colección "pines"), que nadie puede leer desde los equipos */
   const pines = {};
   for (const [id, u] of Object.entries(usuarios)) { if (u.pin) pines[id] = { pin: u.pin }; delete u.pin; }
-  const acceso = { nombre, usuarios: {} };
+  const acceso = { nombre, tipo: tipo === 'peluqueria' ? 'peluqueria' : '', usuarios: {} };
   for (const [id, u] of Object.entries(usuarios)) if (!u.sinAcceso) acceso.usuarios[claveUsuario(u.nombre)] = { id, nombre: u.nombre, rol: u.rol };
   return { data: { config: { general: cfg }, salas, mesas, categorias, productos, usuarios, pines, publico: { acceso } }, root: { nombre, creado: now(), tipo } };
 }
@@ -1020,7 +1102,7 @@ function ensureLicDemo() {
   const D = 864e5, t = Date.now();
   const base = { valor: 99000, diasGracia: 3, estado: 'activa', instrucciones: 'Nequi / Bancolombia: escribe aquí tus datos de pago (se editan en el panel).', whatsapp: SOPORTE_WHATSAPP, linkPago: '', notas: '', creado: t };
   if (window.NEXORA_DEMO_TIPO) base.valor = 70000;
-  DB.rset('licencias/demo', { ...base, negocio: window.NEXORA_DEMO_TIPO === 'peluqueria' ? 'Peluquería Demo' : 'Restaurante Demo', telefono: '', pagadoHasta: endOfDay(t + 20 * D), pagosCount: 1 }, false);
+  DB.rset('licencias/demo', { ...base, negocio: window.NEXORA_DEMO_TIPO === 'peluqueria' ? 'Imperial Estudio by KTC' : 'Restaurante Demo', telefono: '', pagadoHasta: endOfDay(t + 20 * D), pagosCount: 1 }, false);
   DB.rset('licencias/demo/pagos/p1', { fecha: t - 10 * D, monto: base.valor, meses: 1, medio: 'Nequi', nota: '', desde: endOfDay(t - 10 * D), hasta: endOfDay(t + 20 * D), registradoEn: t - 10 * D, numero: 1 }, false);
   DB.rset('licencias/ej1', { ...base, negocio: 'Asadero El Fogón (ejemplo)', telefono: '3001112233', pagadoHasta: endOfDay(t - 2 * D) }, false);
   DB.rset('licencias/ej2', { ...base, negocio: 'Café La Esquina (ejemplo)', telefono: '3004445566', valor: 89000, pagadoHasta: endOfDay(t + 3 * D) }, false);
@@ -1033,7 +1115,7 @@ async function afterLic() {
       if (DB.mode === 'local' && window.NEXORA_DEMO_TIPO && localStorage.getItem('demo_dia') !== hoyStr() && (await DB.hasNegocio())) { DB.resetDemo(); return; }
       if (!(await DB.hasNegocio())) {
         if (DB.mode === 'local') {
-          const t = DEMO_TIPO(); const sd = await buildSeed(t === 'bar' ? 'Bar Demo' : t === 'peluqueria' ? 'Peluquería Demo' : 'Restaurante Demo', '1234', true, t);
+          const t = DEMO_TIPO(); const sd = await buildSeed(t === 'bar' ? 'Bar Demo' : window.NEXORA_DEMO_TIPO === 'peluqueria' ? 'Imperial Estudio by KTC' : t === 'peluqueria' ? 'Peluquería Demo' : 'Restaurante Demo', '1234', true, t);
           if (window.NEXORA_DEMO_TIPO === 'peluqueria') await demoPeluDatos(sd);
           await DB.seed(sd.data, sd.root);
           if (window.NEXORA_DEMO_TIPO) localStorage.setItem('demo_dia', hoyStr());
@@ -1202,10 +1284,10 @@ function syncAcceso() {
   if (!puedeAdministrar() || !S.usrLoaded || !S.cfg || !S.cfg.permisos || S.screen === 'setup') return;
   const usuarios = {};
   S.usuarios.filter(u => u.activo && !u.sinAcceso).forEach(u => { usuarios[claveUsuario(u.nombre)] = { id: u.id, nombre: u.nombre, rol: u.rol }; });
-  const d = { nombre: S.cfg.nombre || '', usuarios };
+  const d = { nombre: S.cfg.nombre || '', tipo: S.cfg.tipo || '', usuarios };
   const j = JSON.stringify(d); if (j === ACC_LAST) return;
   ACC_LAST = j;
-  if (S.acceso && JSON.stringify({ nombre: S.acceso.nombre || '', usuarios: S.acceso.usuarios || {} }) === j) return;
+  if (S.acceso && JSON.stringify({ nombre: S.acceso.nombre || '', tipo: S.acceso.tipo || '', usuarios: S.acceso.usuarios || {} }) === j) return;
   DB.set('publico', 'acceso', d, false);
 }
 /* pasa las contraseñas que estaban dentro de cada usuario a la colección protegida "pines" */
@@ -1280,6 +1362,7 @@ function doRender() {
   let sel = null; if (fid) { try { sel = [act.selectionStart, act.selectionEnd]; } catch (e) { } }
   const keep = {}; $$('[data-keep]', root).forEach(el => keep[el.id] = el.value);
   const scr = {}; $$('[data-sk]', root).forEach(el => scr[el.dataset.sk] = el.scrollTop);
+  aplicarTema();
   root.innerHTML = screenHTML();
   for (const [id, v] of Object.entries(keep)) { const el = document.getElementById(id); if (el) el.value = v; }
   for (const [k, v] of Object.entries(scr)) { const el = root.querySelector(`[data-sk="${k}"]`); if (el) el.scrollTop = v; }
@@ -1335,15 +1418,17 @@ function pinHTML() {
   const neg = esc(S.cfg.nombre || '');
   const lk = lockLeft();
   const demo = DB.mode === 'local' && esPelu() ? `<p class="muted small" style="margin-top:14px">Demo · usuario <b>Administrador</b> · contraseña <b>1234</b></p>` : DB.mode === 'local' ? `<p class="muted small" style="margin-top:14px">Demo · Administrador 1234 · Laura 1111 (caja) · Carlos 2222 · Andrea 2222${modOn('cocina') ? ' · ' + esc(S.cfg.nombreCocina || 'Cocina') + ' 3333' : ''}</p>` : '';
+  const pelu = esPelu();
   return `<div class="center"><div class="card login">
-    <div class="logo-big">${LOGO}<div><b>${APP_NAME}</b><div class="muted small">${neg}</div></div></div>
-    <h2>Iniciar sesión</h2><p class="muted small" style="margin-bottom:16px">Cada persona entra con su usuario y su contraseña.</p>
+    ${pelu ? marcaLogin() : `<div class="logo-big">${LOGO}<div><b>${APP_NAME}</b><div class="muted small">${neg}</div></div></div>`}
+    ${pelu ? '<p class="muted small" style="margin-bottom:16px;text-align:center">Entra con tu usuario y tu contraseña.</p>' : '<h2>Iniciar sesión</h2><p class="muted small" style="margin-bottom:16px">Cada persona entra con su usuario y su contraseña.</p>'}
     <div class="field"><label>Usuario</label><input class="inp" id="pl_u" data-keep data-enter="pinLogin" autocomplete="off" autocapitalize="words" spellcheck="false" placeholder="Tu nombre" value="${esc(localStorage.getItem('nexorapos_lastuser') || '')}"></div>
     <div class="field"><label>Contraseña</label><input class="inp" id="pl_p" data-keep data-enter="pinLogin" type="password" inputmode="numeric" pattern="[0-9]*" maxlength="4" autocomplete="off" placeholder="4 números"></div>
     <button class="btn pri block lg" data-act="pinLogin" ${lk ? 'disabled' : ''}>Entrar</button>
     <p class="small" style="color:var(--bad);margin-top:10px;min-height:18px">${lk ? `Demasiados intentos fallidos. Espera ${lk} segundos.` : esc(S.pinErr || '')}</p>
     ${S.kiosk && S.acceso === null ? `<p class="small" style="color:var(--bad);margin-top:6px">${S.accesoErr ? 'No se pudo leer el negocio (' + esc(S.accesoErr) + '). Revisa el internet o las reglas de Firebase.' : 'Este negocio todavía no está listo para entrar con el link. Abre la app una vez en el equipo principal del negocio.'}</p>` : ''}
     ${demo}${DB.mode === 'firebase' && !S.kiosk ? '<button class="btn ghost sm" style="margin-top:8px" data-act="logoutNegocioAsk">Desconectar este equipo del negocio</button>' : ''}
+    ${pelu ? '<p class="firma">Sistema por NEXORA POS</p>' : ''}
   </div></div>`;
 }
 A.pinLogin = async () => {
@@ -1386,7 +1471,7 @@ async function kioskBoot() {
   S.accesoErr = '';
   ACCUNSUB = DB.subDoc('publico', 'acceso', d => {
     S.acceso = d || null; S.accesoErr = '';
-    if (d && !S.user) S.cfg = { ...(S.cfg || {}), nombre: d.nombre || '' };
+    if (d && !S.user) S.cfg = { ...(S.cfg || {}), nombre: d.nombre || '', ...(d.tipo ? { tipo: d.tipo } : {}) };
     render();
   }, err => { S.acceso = null; S.accesoErr = err.code || 'error'; render(); });
   let sess = null; try { sess = JSON.parse(localStorage.getItem(SESS_KEY())); } catch (e) { }
@@ -1441,7 +1526,7 @@ function appHTML() {
     cocina: S.comandas.filter(c => c.estado === 'pendiente').length,
   };
   const items = NAV.filter(([k]) => canView(k)).map(([k, l]) => `<button class="nb ${navOn === k ? 'on' : ''}" data-act="nav" data-v="${k}">${IC[k]}<span>${k === 'cocina' ? esc(S.cfg.nombreCocina || 'Cocina') : l}</span>${badges[k] ? `<span class="badge">${badges[k]}</span>` : ''}</button>`).join('');
-  return `<div id="app"><nav class="nav"><div class="brand">${LOGO}<span>NEXORA</span></div>${items}<div class="sp"></div></nav><main data-sk="main">${viewHTML()}</main></div>`;
+  return `<div id="app"><nav class="nav">${esPelu() ? marcaNav() : `<div class="brand">${LOGO}<span>NEXORA</span></div>`}${items}<div class="sp"></div></nav><main data-sk="main">${viewHTML()}</main></div>`;
 }
 
 function topHTML(title, extra = '', back = '') {
@@ -2342,31 +2427,41 @@ function vVentas() {
   const costoVend = sum(ok, v => sum((v.items || []).filter(i => i.estado !== 'anulado'), i => costoDe(i) * i.cant));
   const ganancia = netas - costoVend;
   const top = Object.entries(prods).sort((a, b) => b[1].c - a[1].c).slice(0, 10);
+  const pelu = esPelu();
+  const porClase = { servicio: { n: 0, t: 0 }, producto: { n: 0, t: 0 } };
+  if (pelu) ok.forEach(v => (v.items || []).filter(i => i.estado !== 'anulado').forEach(i => { const c = porClase[i.tipo === 'producto' ? 'producto' : 'servicio']; c.n += i.cant; c.t += i.precio * i.cant; }));
+  const atendioDe = v => { if (!pelu) return v.meseroNombre || (v.cliente && v.cliente.nombre) || '—'; const n = [...new Set((v.items || []).filter(i => i.estado !== 'anulado' && i.estilistaNombre).map(i => i.estilistaNombre))]; return n.join(', ') || '—'; };
   const TN = { mesa: 'Mesas', mostrador: 'Mostrador', domicilio: 'Domicilios' };
   const listCard = (title, rows) => `<div class="card pad"><h3 class="sec-t">${title}</h3>${rows || '<p class="muted small">Sin datos</p>'}</div>`;
   return head + `<div class="wrap">${ventasTabs()}
-    <p class="muted small" style="margin:-6px 0 12px">Cada día va de 6:00 a. m. a 6:00 a. m.: lo que se vende en la madrugada cuenta para la noche anterior.</p>
-    <div class="kpis">
+    ${pelu ? '' : '<p class="muted small" style="margin:-6px 0 12px">Cada día va de 6:00 a. m. a 6:00 a. m.: lo que se vende en la madrugada cuenta para la noche anterior.</p>'}
+    ${pelu ? `<div class="kpis">
+      <div class="card kpi"><div class="l">Ventas</div><div class="v">${money(tot)}</div><div class="muted small">servicios ${money(porClase.servicio.t)} · productos ${money(porClase.producto.t)}</div></div>
+      <div class="card kpi"><div class="l">Clientes atendidos</div><div class="v">${ok.length}</div><div class="muted small">${anul.length ? anul.length + ' ventas anuladas' : 'ninguna venta anulada'}</div></div>
+      <div class="card kpi"><div class="l">Promedio por cliente</div><div class="v">${money(ok.length ? tot / ok.length : 0)}</div><div class="muted small">lo que gasta cada cliente</div></div>
+      <div class="card kpi"><div class="l">Descuentos</div><div class="v">${money(desc)}</div><div class="muted small">${ok.filter(v => v.descuentoValor).length} ventas con descuento</div></div>
+    </div>` : `<div class="kpis">
       <div class="card kpi"><div class="l">Ventas</div><div class="v">${money(tot)}</div><div class="muted small">sin propinas</div></div>
       <div class="card kpi"><div class="l">Cuentas</div><div class="v">${ok.length}</div><div class="muted small">${anul.length} anuladas</div></div>
       <div class="card kpi"><div class="l">Ticket promedio</div><div class="v">${money(ok.length ? tot / ok.length : 0)}</div><div class="muted small">${pers} personas en mesa</div></div>
       <div class="card kpi"><div class="l">Propinas</div><div class="v">${money(prop)}</div><div class="muted small">descuentos ${money(desc)}</div></div>
-    </div>
+    </div>`}
     ${verCostos ? `<div class="kpis">
       <div class="card kpi"><div class="l">Costo de lo vendido</div><div class="v">${money(costoVend)}</div><div class="muted small">lo que vale en factura del proveedor</div></div>
-      <div class="card kpi"><div class="l">Ganancia bruta</div><div class="v" style="color:${ganancia >= 0 ? 'var(--ok)' : 'var(--bad)'}">${money(ganancia)}</div><div class="muted small">ventas sin domicilios − costo</div></div>
+      <div class="card kpi"><div class="l">Ganancia bruta</div><div class="v" style="color:${ganancia >= 0 ? 'var(--ok)' : 'var(--bad)'}">${money(ganancia)}</div><div class="muted small">${pelu ? 'ventas − costo de los productos' : 'ventas sin domicilios − costo'}</div></div>
       <div class="card kpi"><div class="l">% de utilidad</div><div class="v">${netas ? Math.round(ganancia / netas * 1000) / 10 : 0}%</div><div class="muted small">ganancia sobre ventas</div></div>
     </div>` : ''}
     <div class="grid3" style="align-items:start;margin-bottom:16px">
       ${listCard('Recaudo por medio de pago', Object.entries(porMedio).sort((a, b) => b[1] - a[1]).map(([m, v]) => `<div class="list-row"><span>${esc(m)}</span><b>${money(v)}</b></div>`).join(''))}
-      ${listCard('Por tipo de venta', Object.entries(porTipo).map(([t, v]) => `<div class="list-row"><span>${TN[t] || t} <span class="muted">· ${v.n}</span></span><b>${money(v.t)}</b></div>`).join(''))}
+      ${pelu ? listCard('Servicios y productos', ok.length ? `<div class="list-row"><span>Servicios <span class="muted">· ${porClase.servicio.n}</span></span><b>${money(porClase.servicio.t)}</b></div><div class="list-row"><span>Productos <span class="muted">· ${porClase.producto.n}</span></span><b>${money(porClase.producto.t)}</b></div>` : '')
+      : listCard('Por tipo de venta', Object.entries(porTipo).map(([t, v]) => `<div class="list-row"><span>${TN[t] || t} <span class="muted">· ${v.n}</span></span><b>${money(v.t)}</b></div>`).join(''))}
       ${listCard(esPelu() ? 'Por ' + rolName('mesero').toLowerCase() : 'Por mesero', Object.entries(porMes).sort((a, b) => b[1].t - a[1].t).map(([m, v]) => `<div class="list-row"><span>${esc(m)} <span class="muted">· ${v.n} ${esPelu() ? 'servicios y productos' : 'mesas'}</span></span><span class="num"><b>${money(v.t)}</b>${esPelu() ? '' : `<div class="muted small">prop. ${money(v.p)}</div>`}</span></div>`).join(''))}
     </div>
     <div class="grid2" style="align-items:start;grid-template-columns:1fr 2fr">
       ${listCard('Más vendidos', top.map(([n, v], i) => `<div class="list-row"><span><span class="muted">${i + 1}.</span> ${esc(n)}</span><span class="num"><b>${v.c}</b> <span class="muted small">${money(v.t)}</span>${verCostos ? `<div class="small" style="color:var(--ok)">gan. ${money(v.g)}</div>` : ''}</span></div>`).join(''))}
       <div class="card" style="overflow:auto"><div class="row between pad" style="padding-bottom:6px"><h3 class="sec-t" style="margin:0">Detalle</h3><button class="btn sm" data-act="exportVentas" ${list.length ? '' : 'disabled'}>Exportar a Excel</button></div>
       ${list.length ? `<table class="tbl"><thead><tr><th>Hora</th><th>Cuenta</th><th>Atendió</th><th>Pago</th><th class="num">Total</th></tr></thead><tbody>
-      ${list.map(v => `<tr class="click" data-act="verVenta" data-id="${v.id}" style="${v.estado === 'anulada' ? 'opacity:.55' : ''}"><td>${hhmm(v.cerradaEn)}</td><td><b>${esc(tituloVenta(v))}</b>${v.estado === 'anulada' ? ' <span class="tag bad">Anulada</span>' : ''}</td><td>${esc(v.meseroNombre || (v.cliente && v.cliente.nombre) || '')}</td><td class="small">${esc((v.pagos || []).map(p => p.medio).join(', '))}</td><td class="num"><b>${money((v.total || 0) + (v.propina || 0))}</b></td></tr>`).join('')}
+      ${list.map(v => `<tr class="click" data-act="verVenta" data-id="${v.id}" style="${v.estado === 'anulada' ? 'opacity:.55' : ''}"><td>${hhmm(v.cerradaEn)}</td><td><b>${esc(tituloVenta(v))}</b>${pelu && v.cliente ? ` <span class="muted">· ${esc(v.cliente.nombre)}</span>` : ''}${v.estado === 'anulada' ? ' <span class="tag bad">Anulada</span>' : ''}</td><td>${esc(pelu ? atendioDe(v) : (v.meseroNombre || (v.cliente && v.cliente.nombre) || ''))}</td><td class="small">${esc((v.pagos || []).map(p => p.medio).join(', '))}</td><td class="num"><b>${money((v.total || 0) + (v.propina || 0))}</b></td></tr>`).join('')}
       </tbody></table>` : '<div class="empty">No hay ventas este día</div>'}</div>
     </div></div>`;
 }
@@ -3703,11 +3798,11 @@ A.aSoloAnul = () => { S.aTipo = 'anulacion'; render(); };
    PELUQUERÍA — agenda de citas, fila de llegada, clientes y comisiones
    (se activa cuando el negocio es de tipo "peluqueria")
    ===================================================================== */
-const esPelu = () => S.cfg.tipo === 'peluqueria';
+const esPelu = () => !!S.cfg && S.cfg.tipo === 'peluqueria';
 const esServicio = p => !!p && p.tipo === 'servicio';
 const estilistas = () => S.usuarios.filter(u => u.activo && (u.atiende ?? u.rol === 'mesero'));
 const gUser = id => S.usuarios.find(u => u.id === id);
-const COLORES_EST = ['#3b5bdb', '#0ca678', '#e8590c', '#ae3ec9', '#1098ad', '#d6336c', '#f59f00', '#495057'];
+const COLORES_EST = ['#8a3b7f', '#3e7f78', '#b08440', '#c45a7a', '#4f5d95', '#6f7d3a', '#a0522d', '#5f5862'];
 const colorEst = id => { const i = estilistas().findIndex(u => u.id === id); return i < 0 ? '#868e96' : COLORES_EST[i % COLORES_EST.length]; };
 const hm2min = s => { const [h, m] = String(s || '0:0').split(':').map(Number); return (h || 0) * 60 + (m || 0); };
 const min2hm = m => String(Math.floor(m / 60)).padStart(2, '0') + ':' + String(m % 60).padStart(2, '0');
@@ -4138,7 +4233,7 @@ A.coPrint = () => {
 
 /* ===================== datos de ejemplo de una peluquería ===================== */
 const PELU_EJEMPLO = {
-  categorias: [['Cortes', '#3b5bdb'], ['Barbería', '#0ca678'], ['Color', '#ae3ec9'], ['Peinados', '#1098ad'], ['Tratamientos', '#f59f00'], ['Uñas', '#e64980'], ['Cejas y pestañas', '#7048e8'], ['Productos', '#495057']],
+  categorias: [['Cortes', '#7a3b6e'], ['Barbería', '#4f5d75'], ['Color', '#b5577a'], ['Peinados', '#a9813e'], ['Tratamientos', '#5d8a7a'], ['Uñas', '#c97b8e'], ['Cejas y pestañas', '#5a3d7a'], ['Productos', '#5f5862']],
   servicios: [
     ['Corte caballero', 'Cortes', 20000, 30], ['Corte dama', 'Cortes', 35000, 45], ['Corte niño', 'Cortes', 15000, 30], ['Corte dama + lavado y secado', 'Cortes', 45000, 60],
     ['Barba', 'Barbería', 12000, 20], ['Corte + barba', 'Barbería', 30000, 45], ['Afeitado con toalla caliente', 'Barbería', 18000, 30], ['Cejas caballero', 'Barbería', 6000, 10],
@@ -4399,6 +4494,42 @@ A.saveUserPelu = async () => {
   }
   closeModal(); toast('Guardado', 'ok');
 };
+
+/* ===================== IMAGEN DEL SALÓN =====================
+   Tema propio para la peluquería: berenjena imperial con detalles en latón, títulos en
+   Bodoni Moda (la letra de las revistas de moda) y texto en Jost. Solo se activa en
+   negocios tipo peluquería; el bar y los restaurantes se ven igual que siempre. */
+const CORONA = '<svg class="corona" viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M10.5 33.5 8 16.5l9.2 7.3L24 11.5l6.8 12.3 9.2-7.3-2.5 17" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M11 37.5h26" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="8" cy="15" r="1.9" fill="currentColor"/><circle cx="24" cy="10" r="1.9" fill="currentColor"/><circle cx="40" cy="15" r="1.9" fill="currentColor"/><path d="M24 26.5l2.2 2.2-2.2 2.2-2.2-2.2z" fill="currentColor"/></svg>';
+function partesMarca() {
+  const n = String((S.cfg && S.cfg.nombre) || 'Peluquería').trim();
+  const m = n.match(/^(.*?)\s+(by\s+.+)$/i);
+  return m ? [m[1], m[2]] : [n, ''];
+}
+function marcaNav() {
+  const [a, b] = partesMarca();
+  return `<div class="brand marca">${CORONA}<span class="marca-n">${esc(a.split(/\s+/)[0])}</span>${b || a.split(/\s+/).length > 1 ? `<span class="marca-b">${esc(b || a.split(/\s+/).slice(1).join(' '))}</span>` : ''}</div>`;
+}
+function marcaLogin() {
+  const [a, b] = partesMarca();
+  return `<div class="marca-login">${CORONA}<h1>${esc(a)}</h1>${b ? `<span>${esc(b)}</span>` : ''}</div>`;
+}
+const FAVICON_CORONA = "data:image/svg+xml," + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48"><rect width="48" height="48" rx="12" fill="#2b1631"/><g fill="none" stroke="#d4b47c" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M12 33 10 18l8 6.4L24 13l6 11.4 8-6.4-2 15"/><path d="M12.5 37h23"/></g></svg>');
+let TEMA_ACTUAL = null;
+function aplicarTema() {
+  const on = !!(S.cfg && esPelu());
+  if (on === TEMA_ACTUAL) return;
+  TEMA_ACTUAL = on;
+  document.body.classList.toggle('tema-imperial', on);
+  if (!on) return;
+  if (!document.getElementById('fuentes-imperial')) {
+    const pc = document.createElement('link'); pc.rel = 'preconnect'; pc.href = 'https://fonts.gstatic.com'; pc.crossOrigin = ''; document.head.appendChild(pc);
+    const l = document.createElement('link'); l.id = 'fuentes-imperial'; l.rel = 'stylesheet';
+    l.href = 'https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400&family=Jost:wght@400;500;600&display=swap';
+    document.head.appendChild(l);
+  }
+  const ic = document.querySelector('link[rel="icon"]'); if (ic) ic.href = FAVICON_CORONA;
+  if (S.cfg.nombre) document.title = S.cfg.nombre;
+}
 
 /* ===================== inicio ===================== */
 if (location.hash === '#nexora') bootAdmin(); else boot();
