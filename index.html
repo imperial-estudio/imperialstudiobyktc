@@ -7,7 +7,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="NEXORA POS">
-<title>NEXORA POS · Peluquería (demostración)</title>
+<title>NEXORA POS</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%233b5bdb'/%3E%3Cpath d='M14 34V14l20 20V14' stroke='%23fff' stroke-width='3.2' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <style>
 :root{
@@ -510,7 +510,6 @@ body.tema-imperial{
 <div id="modal"></div>
 <div id="toast"></div>
 <div id="print"></div>
-<script>window.NEXORA_DEMO_TIPO='peluqueria';(function(){var P='pelu_demo:',S=Storage.prototype,g=S.getItem,s=S.setItem,r=S.removeItem;S.getItem=function(k){return g.call(this,P+k)};S.setItem=function(k,v){return s.call(this,P+k,v)};S.removeItem=function(k){return r.call(this,P+k)};})();</script>
 <script type="module">
 /* Ejemplo de bar: productos del inventario de AC Boutique (semana NOVIEMBRE 13-16) */
 const BAR_EJEMPLO = [{"nombre": "Águila Original", "cat": "Cervezas / Sodas", "precio": 3500, "costo": 2083, "stock": 56, "min": 24, "comanda": true, "opciones": [], "porCaja": 24}, {"nombre": "Costeña", "cat": "Cervezas / Sodas", "precio": 3000, "costo": 1875, "stock": 61, "min": 24, "comanda": true, "opciones": [], "porCaja": 24}, {"nombre": "Águila Light", "cat": "Cervezas / Sodas", "precio": 3500, "costo": 1958, "stock": 9, "min": 24, "comanda": true, "opciones": [], "porCaja": 24}, {"nombre": "Costeñita", "cat": "Cervezas / Sodas", "precio": 3500, "costo": 2026, "stock": 236, "min": 24, "comanda": true, "opciones": [], "porCaja": 38}, {"nombre": "Póker", "cat": "Cervezas / Sodas", "precio": 3500, "costo": 2833, "stock": 0, "min": 0, "comanda": true, "opciones": []}, {"nombre": "Budweiser", "cat": "Cervezas / Sodas", "precio": 3500, "costo": 2500, "stock": 0, "min": 0, "comanda": true, "opciones": []}, {"nombre": "Club Colombia", "cat": "Cervezas / Sodas", "precio": 5000, "costo": 3250, "stock": 18, "min": 0, "comanda": true, "opciones": []}, {"nombre": "Heineken", "cat": "Cervezas / Sodas", "precio": 5000, "costo": 2583, "stock": 0, "min": 0, "comanda": true, "opciones": []}, {"nombre": "Stella", "cat": "Cervezas / Sodas", "precio": 5000, "costo": 3250, "stock": 35, "min": 0, "comanda": true, "opciones": []}, {"nombre": "Smirnoff", "cat": "Cervezas / Sodas", "precio": 10000, "costo": 8000, "stock": 17, "min": 0, "comanda": true, "opciones": []}, {"nombre": "Coronita", "cat": "Cervezas / Sodas", "precio": 5000, "costo": 2916, "stock": 56, "min": 24, "comanda": true, "opciones": [], "porCaja": 24}, {"nombre": "Electrolit", "cat": "Cervezas / Sodas", "precio": 10000, "costo": 6583, "stock": 20, "min": 6, "comanda": true, "opciones": []}, {"nombre": "Soda Bretaña", "cat": "Cervezas / Sodas", "precio": 4000, "costo": 2416, "stock": 10, "min": 6, "comanda": true, "opciones": [], "porCaja": 24}, {"nombre": "Agua", "cat": "Cervezas / Sodas", "precio": 3000, "costo": 750, "stock": 22, "min": 12, "comanda": true, "opciones": [], "porCaja": 24}, {"nombre": "Gatorade", "cat": "Cervezas / Sodas", "precio": 5000, "costo": 3333, "stock": 8, "min": 6, "comanda": true, "opciones": [], "porCaja": 12}, {"nombre": "Coca Cola", "cat": "Cervezas / Sodas", "precio": 4000, "costo": 2500, "stock": 0, "min": 0, "comanda": true, "opciones": []}, {"nombre": "Czechvar", "cat": "Cervezas / Sodas", "precio": 15000, "costo": 9733, "stock": 0, "min": 0, "comanda": true, "opciones": []}, {"nombre": "Liefmans", "cat": "Cervezas / Sodas", "precio": 15000, "costo": 13722, "stock": 0, "min": 0, "comanda": true, "opciones": []}, {"nombre": "BBC", "cat": "Cervezas / Sodas", "precio": 10000, "costo": 4747, "stock": 0, "min": 0, "comanda": true, "opciones": []}, {"nombre": "Aguardiente G", "cat": "Botellas", "precio": 125000, "costo": 94000, "stock": 3, "min": 3, "comanda": true, "opciones": []}, {"nombre": "Aguardiente Limo", "cat": "Botellas", "precio": 80000, "costo": 58000, "stock": 9, "min": 6, "comanda": true, "opciones": [], "porCaja": 12}, {"nombre": "Medellín G", "cat": "Botellas", "precio": 135000, "costo": 113000, "stock": 0, "min": 0, "comanda": true, "opciones": []}, {"nombre": "8 Años", "cat": "Botellas", "precio": 110000, "costo": 70000, "stock": 0, "min": 0, "comanda": true, "opciones": []}, {"nombre": "Medellín Limo", "cat": "Botellas", "precio": 85000, "costo": 59000, "stock": 0, "min": 0, "comanda": true, "opciones": []}, {"nombre": "Caldas Litro", "cat": "Botellas", "precio": 85000, "costo": 53000, "stock": 1, "min": 0, "comanda": true, "opciones": []}, {"nombre": "Caldas Pipo", "cat": "Botellas", "precio": 70000, "costo": 50000, "stock": 0, "min": 0, "comanda": true, "opciones": []}, {"nombre": "Caldas G", "cat": "Botellas", "precio": 130000, "costo": 90000, "stock": 0, "min": 0, "comanda": true, "opciones": []}, {"nombre": "Amarillo", "cat": "Botellas", "precio": 80000, "costo": 45000, "stock": 3, "min": 0, "comanda": true, "opciones": []}, {"nombre": "Amarillo Garrafa", "cat": "Botellas", "precio": 120000, "costo": 86000, "stock": 0, "min": 0, "comanda": true, "opciones": []}, {"nombre": "Aguardiente Pipo", "cat": "Botellas", "precio": 65000, "costo": 45000, "stock": 2, "min": 0, "comanda": true, "opciones": []}, {"nombre": "JP", "cat": "Botellas", "precio": 15000, "costo": 11300, "stock": 0, "min": 0, "comanda": true, "opciones": []}, {"nombre": "Buchanan's Master Litro", "cat": "Botellas", "precio": 15000, "costo": 8250, "stock": 0, "min": 0, "comanda": true, "opciones": []}, {"nombre": "Buchanan's Master 750", "cat": "Botellas", "precio": 10000, "costo": 7000, "stock": 0, "min": 0, "comanda": true, "opciones": []}, {"nombre": "Old Parr Litro", "cat": "Botellas", "precio": 10000, "costo": 7000, "stock": 0, "min": 0, "comanda": true, "opciones": []}, {"nombre": "Old Parr 750", "cat": "Botellas", "precio": 220000, "costo": 175000, "stock": 0, "min": 0, "comanda": true, "opciones": []}, {"nombre": "Michelada tradicional", "cat": "Micheladas", "precio": 8000, "costo": 5000, "stock": null, "min": 0, "comanda": true, "opciones": ["Frutos rojos", "Mango biche", "Fresa", "Maracuyá", "Chicle", "Mora azul", "Sin sabor"]}, {"nombre": "Soda normal", "cat": "Micheladas", "precio": 10000, "costo": 7000, "stock": null, "min": 0, "comanda": true, "opciones": ["Frutos rojos", "Mango biche", "Fresa", "Maracuyá", "Chicle", "Mora azul", "Sin sabor"]}, {"nombre": "Soda cerveza", "cat": "Micheladas", "precio": 12000, "costo": 9000, "stock": null, "min": 0, "comanda": true, "opciones": ["Frutos rojos", "Mango biche", "Fresa", "Maracuyá", "Chicle", "Mora azul", "Sin sabor"]}, {"nombre": "Michelada Corona", "cat": "Micheladas", "precio": 15000, "costo": 10125, "stock": null, "min": 0, "comanda": true, "opciones": ["Frutos rojos", "Mango biche", "Fresa", "Maracuyá", "Chicle", "Mora azul", "Sin sabor"]}, {"nombre": "Michelada Smirnoff", "cat": "Micheladas", "precio": 16000, "costo": 9500, "stock": null, "min": 0, "comanda": true, "opciones": ["Frutos rojos", "Mango biche", "Fresa", "Maracuyá", "Chicle", "Mora azul", "Sin sabor"]}];
@@ -527,7 +526,14 @@ const BAR_EJEMPLO = [{"nombre": "Águila Original", "cat": "Cervezas / Sodas", "
    Si FIREBASE_CONFIG se deja en null, la app corre en MODO DEMO
    (los datos quedan solo en este navegador).
    ===================================================================== */
-const FIREBASE_CONFIG = null;
+const FIREBASE_CONFIG = {
+  apiKey: "AIzaSyCnBZoQCA5MruqLNvFuK-5oB5VsZ-isJ1A",
+  authDomain: "nexora-pos-4bc3b.firebaseapp.com",
+  projectId: "nexora-pos-4bc3b",
+  storageBucket: "nexora-pos-4bc3b.firebasestorage.app",
+  messagingSenderId: "99456077026",
+  appId: "1:99456077026:web:91e7429d704dc2eb33e2bb"
+};
 /* Ejemplo:
 const FIREBASE_CONFIG = {
   apiKey: "AIza...",
@@ -1102,7 +1108,7 @@ function ensureLicDemo() {
   const D = 864e5, t = Date.now();
   const base = { valor: 99000, diasGracia: 3, estado: 'activa', instrucciones: 'Nequi / Bancolombia: escribe aquí tus datos de pago (se editan en el panel).', whatsapp: SOPORTE_WHATSAPP, linkPago: '', notas: '', creado: t };
   if (window.NEXORA_DEMO_TIPO) base.valor = 70000;
-  DB.rset('licencias/demo', { ...base, negocio: window.NEXORA_DEMO_TIPO === 'peluqueria' ? 'Imperial Estudio by KTC' : 'Restaurante Demo', telefono: '', pagadoHasta: endOfDay(t + 20 * D), pagosCount: 1 }, false);
+  DB.rset('licencias/demo', { ...base, negocio: window.NEXORA_DEMO_TIPO === 'peluqueria' ? 'Imperial Studio by KTC' : 'Restaurante Demo', telefono: '', pagadoHasta: endOfDay(t + 20 * D), pagosCount: 1 }, false);
   DB.rset('licencias/demo/pagos/p1', { fecha: t - 10 * D, monto: base.valor, meses: 1, medio: 'Nequi', nota: '', desde: endOfDay(t - 10 * D), hasta: endOfDay(t + 20 * D), registradoEn: t - 10 * D, numero: 1 }, false);
   DB.rset('licencias/ej1', { ...base, negocio: 'Asadero El Fogón (ejemplo)', telefono: '3001112233', pagadoHasta: endOfDay(t - 2 * D) }, false);
   DB.rset('licencias/ej2', { ...base, negocio: 'Café La Esquina (ejemplo)', telefono: '3004445566', valor: 89000, pagadoHasta: endOfDay(t + 3 * D) }, false);
@@ -1115,7 +1121,7 @@ async function afterLic() {
       if (DB.mode === 'local' && window.NEXORA_DEMO_TIPO && localStorage.getItem('demo_dia') !== hoyStr() && (await DB.hasNegocio())) { DB.resetDemo(); return; }
       if (!(await DB.hasNegocio())) {
         if (DB.mode === 'local') {
-          const t = DEMO_TIPO(); const sd = await buildSeed(t === 'bar' ? 'Bar Demo' : window.NEXORA_DEMO_TIPO === 'peluqueria' ? 'Imperial Estudio by KTC' : t === 'peluqueria' ? 'Peluquería Demo' : 'Restaurante Demo', '1234', true, t);
+          const t = DEMO_TIPO(); const sd = await buildSeed(t === 'bar' ? 'Bar Demo' : window.NEXORA_DEMO_TIPO === 'peluqueria' ? 'Imperial Studio by KTC' : t === 'peluqueria' ? 'Peluquería Demo' : 'Restaurante Demo', '1234', true, t);
           if (window.NEXORA_DEMO_TIPO === 'peluqueria') await demoPeluDatos(sd);
           await DB.seed(sd.data, sd.root);
           if (window.NEXORA_DEMO_TIPO) localStorage.setItem('demo_dia', hoyStr());
@@ -3417,9 +3423,14 @@ async function loadXLSX() {
   for (const u of XLSX_URLS) { try { XLSXmod = await import(u); return XLSXmod; } catch (e) { console.warn('No cargó', u, e); } }
   throw new Error('No se pudo cargar el lector de Excel. Revisa la conexión a internet.');
 }
-const IMP_CAMPOS = [['nombre', 'Producto *'], ['precio', 'Precio de venta *'], ['costo', 'Costo'], ['stock', 'Stock'], ['categoria', 'Categoría'], ['stockMin', 'Stock mínimo'], ['comanda', 'Va a comanda (Sí/No)'], ['opciones', 'Opciones / sabores'], ['porCaja', 'Unidades por caja']];
+const IMP_CAMPOS_BASE = [['nombre', 'Producto *'], ['precio', 'Precio de venta *'], ['costo', 'Costo'], ['stock', 'Stock'], ['categoria', 'Categoría'], ['stockMin', 'Stock mínimo'], ['comanda', 'Va a comanda (Sí/No)'], ['opciones', 'Opciones / sabores'], ['porCaja', 'Unidades por caja']];
+/* en peluquerías también se importan servicios: tipo (servicio o producto) y duración en minutos */
+const IMP_CAMPOS_PELU = [['nombre', 'Servicio o producto *'], ['precio', 'Precio *'], ['tipo', 'Tipo (Servicio/Producto)'], ['duracion', 'Duración (minutos)'], ['categoria', 'Categoría'], ['costo', 'Costo'], ['stock', 'Stock'], ['stockMin', 'Stock mínimo']];
+const impCampos = () => (esPelu() ? IMP_CAMPOS_PELU : IMP_CAMPOS_BASE);
 const IMP_RX = {
-  nombre: /^(producto|productos|nombre|descripcion|articulo|item|referencia)/,
+  tipo: /^tipo$|^tipo\s*(de\s*)?(item|servicio|producto)|servicio\s*(o|\/)\s*producto/,
+  duracion: /durac|minutos|tiempo/,
+  nombre: /^(producto|productos|nombre|descripcion|articulo|item|referencia|servicio$|servicios$)/,
   precio: /^(precio\s*(de\s*)?venta|pvp|precio|valor\s*venta|precio\s*unitario)$/,
   costo: /costo|precio\s*(de\s*)?(factura|compra)|valor\s*compra/,
   stock: /^(stock|existencia|existencias|inventario|saldo|cantidad\s*actual)/,
@@ -3441,7 +3452,7 @@ function toNum(v) {
 function impLoadSheet() {
   const ws = IMP.wb.Sheets[IMP.sheet];
   const rows = XLSXmod.utils.sheet_to_json(ws, { header: 1, raw: true, defval: null, blankrows: false });
-  const all = Object.values(IMP_RX);
+  const all = impCampos().map(([k]) => IMP_RX[k]);
   let hi = -1, best = 0;
   for (let i = 0; i < Math.min(rows.length, 15); i++) {
     const sc = (rows[i] || []).filter(c => typeof c === 'string' && all.some(rx => rx.test(norm(c).trim()))).length;
@@ -3451,7 +3462,7 @@ function impLoadSheet() {
   IMP.headers = Array.from({ length: ncol }, (_, c) => { const h = hi >= 0 ? (rows[hi] || [])[c] : null; return h != null && String(h).trim() ? String(h).trim() : 'Columna ' + colLetter(c); });
   IMP.data = rows.slice(hi + 1);
   const map = {}, used = new Set();
-  IMP_CAMPOS.forEach(([k]) => {
+  impCampos().forEach(([k]) => {
     const i = IMP.headers.findIndex((h, c) => !used.has(c) && !/^Columna /.test(h) && IMP_RX[k].test(norm(h).trim()));
     map[k] = i; if (i >= 0) used.add(i);
   });
@@ -3478,6 +3489,7 @@ function impRows() {
       comanda: m.comanda < 0 ? true : (cm != null && /^(si|s|x|1|true|yes)$/.test(norm(cm).trim())),
       opciones: String(cell(r, 'opciones') ?? '').split(',').map(x => x.trim()).filter(Boolean),
       porCaja: Math.max(0, Math.round(toNum(cell(r, 'porCaja')) || 0)),
+      ...(esPelu() ? (() => { const t = norm(cell(r, 'tipo') ?? '').trim(); const prod = t ? /^prod/.test(t) : st != null; return { tipo: prod ? 'producto' : 'servicio', duracion: prod ? 0 : Math.max(0, Math.round(toNum(cell(r, 'duracion')) || 0)) || 30 }; })() : {}),
     });
   });
   const rows = [...out.values()];
@@ -3485,8 +3497,8 @@ function impRows() {
   return { rows, ign };
 }
 function impHTML() {
-  if (!IMP || IMP.step === 1) return `${mHead('Importar productos desde Excel')}<div class="mb">
-    <p style="margin-bottom:10px">Sube el archivo de Excel (.xlsx) o .csv con tus productos. La app reconoce estas columnas: <b>Producto, Precio de venta, Costo, Stock, Categoría, Stock mínimo, Comanda, Opciones y Unidades por caja</b>. No importa el orden: después te deja revisar qué columna es cada cosa.</p>
+  if (!IMP || IMP.step === 1) return `${mHead(esPelu() ? 'Importar servicios y productos desde Excel' : 'Importar productos desde Excel')}<div class="mb">
+    <p style="margin-bottom:10px">${esPelu() ? 'Sube el archivo de Excel (.xlsx) o .csv con tus servicios y productos. La app reconoce estas columnas: <b>Nombre, Categoría, Tipo (Servicio o Producto), Precio, Duración en minutos, Costo y Stock</b>.' : 'Sube el archivo de Excel (.xlsx) o .csv con tus productos. La app reconoce estas columnas: <b>Producto, Precio de venta, Costo, Stock, Categoría, Stock mínimo, Comanda, Opciones y Unidades por caja</b>.'} No importa el orden: después te deja revisar qué columna es cada cosa.</p>
     <div class="field"><input class="inp" type="file" id="imp_file" data-ch="impFile" accept=".xlsx,.xls,.csv"></div>
     ${IMP && IMP.err ? `<p class="small" style="color:var(--bad)">${esc(IMP.err)}</p>` : ''}${IMP && IMP.loading ? '<p class="muted small">Leyendo el archivo…</p>' : ''}
     <p class="muted small">¿No tienes el archivo armado? <button class="lnk" data-act="impPlantilla">Descarga la plantilla</button>, llénala y súbela.</p>
@@ -3494,16 +3506,19 @@ function impHTML() {
   const { rows, ign } = impRows();
   const nuevos = rows.filter(r => !r.existe).length, upd = rows.length - nuevos;
   const opt = sel => `<option value="-1">— no usar —</option>` + IMP.headers.map((h, i) => `<option value="${i}" ${i === sel ? 'selected' : ''}>${esc(h)}</option>`).join('');
+  const P = esPelu() ? 'servicios y productos' : 'productos';
   return `${mHead('Importar · ' + esc(IMP.fileName))}<div class="mb">
     ${IMP.wb.SheetNames.length > 1 ? `<div class="field"><label>Hoja del archivo</label><select class="inp" data-ch="impSheet">${IMP.wb.SheetNames.map(s => `<option ${s === IMP.sheet ? 'selected' : ''}>${esc(s)}</option>`).join('')}</select></div>` : ''}
-    <div class="grid3">${IMP_CAMPOS.filter(([k]) => k !== 'comanda' || modOn('cocina')).map(([k, l]) => `<div class="field"><label>${l}</label><select class="inp" data-ch="impMap" data-k="${k}">${opt(IMP.map[k])}</select></div>`).join('')}</div>
+    <div class="grid3">${impCampos().filter(([k]) => k !== 'comanda' || modOn('cocina')).map(([k, l]) => `<div class="field"><label>${l}</label><select class="inp" data-ch="impMap" data-k="${k}">${opt(IMP.map[k])}</select></div>`).join('')}</div>
     <label class="chk"><input type="checkbox" id="imp_upd" ${IMP.upd !== false ? 'checked' : ''} data-ch="impUpd"> Si el producto ya existe (mismo nombre), actualizar su precio, costo y stock</label>
-    ${S.productos.length ? `<label class="chk"><input type="checkbox" id="imp_rep" ${IMP.rep ? 'checked' : ''} data-ch="impRep"> Borrar los productos que no están en este archivo (por ejemplo, el menú de ejemplo) — ${S.productos.filter(p => !rows.some(r => r.existe && r.existe.id === p.id)).length} productos</label>` : ''}
-    <div class="paysum ${rows.length ? 'okk' : 'falta'}" style="margin-top:8px"><span>${rows.length} productos listos · ${nuevos} nuevos · ${upd} ya existen</span><span>${ign ? ign + ' filas ignoradas' : ''}</span></div>
-    ${rows.length ? `<div class="imp-prev"><table class="tbl"><thead><tr><th>Producto</th><th>Categoría</th><th class="num">Precio</th><th class="num">Costo</th><th class="num">Stock</th><th></th></tr></thead><tbody>
+    ${S.productos.length ? `<label class="chk"><input type="checkbox" id="imp_rep" ${IMP.rep ? 'checked' : ''} data-ch="impRep"> Borrar ${esPelu() ? 'los servicios y productos que no están en este archivo (por ejemplo, los de ejemplo)' : 'los productos que no están en este archivo (por ejemplo, el menú de ejemplo)'} — ${S.productos.filter(p => !rows.some(r => r.existe && r.existe.id === p.id)).length} ${esPelu() ? 'en total' : 'productos'}</label>` : ''}
+    <div class="paysum ${rows.length ? 'okk' : 'falta'}" style="margin-top:8px"><span>${rows.length} ${P} listos · ${nuevos} nuevos · ${upd} ya existen</span><span>${ign ? ign + ' filas ignoradas' : ''}</span></div>
+    ${rows.length && esPelu() ? `<div class="imp-prev"><table class="tbl"><thead><tr><th>Nombre</th><th>Categoría</th><th>Tipo</th><th class="num">Precio</th><th class="num">Duración</th><th></th></tr></thead><tbody>
+      ${rows.slice(0, 200).map(r => `<tr><td>${esc(r.nombre)}</td><td>${esc(r.categoria || 'General')}</td><td>${r.tipo === 'producto' ? 'Producto' : 'Servicio'}</td><td class="num">${money(r.precio)}</td><td class="num">${r.tipo === 'producto' ? '—' : r.duracion + ' min'}</td><td>${r.existe ? '<span class="tag info">Actualiza</span>' : '<span class="tag ok">Nuevo</span>'}</td></tr>`).join('')}
+    </tbody></table></div>` : rows.length ? `<div class="imp-prev"><table class="tbl"><thead><tr><th>Producto</th><th>Categoría</th><th class="num">Precio</th><th class="num">Costo</th><th class="num">Stock</th><th></th></tr></thead><tbody>
       ${rows.slice(0, 60).map(r => `<tr><td>${esc(r.nombre)}</td><td>${esc(r.categoria || 'General')}</td><td class="num">${money(r.precio)}</td><td class="num">${r.costo ? money(r.costo) : '—'}</td><td class="num">${r.stock == null ? '<span class="muted">sin control</span>' : num(r.stock)}</td><td>${r.existe ? '<span class="tag info">Actualiza</span>' : '<span class="tag ok">Nuevo</span>'}</td></tr>`).join('')}
     </tbody></table></div>` : '<p class="muted small" style="margin-top:10px">No se encontraron productos. Revisa que estén bien elegidas las columnas de Producto y Precio de venta.</p>'}
-  </div><div class="mf"><button class="btn" data-act="impVolver" style="margin-right:auto">Elegir otro archivo</button><button class="btn" data-act="closeModal">Cancelar</button><button class="btn pri" data-act="impImportar" ${rows.length ? '' : 'disabled'}>Importar ${rows.length} productos</button></div>`;
+  </div><div class="mf"><button class="btn" data-act="impVolver" style="margin-right:auto">Elegir otro archivo</button><button class="btn" data-act="closeModal">Cancelar</button><button class="btn pri" data-act="impImportar" ${rows.length ? '' : 'disabled'}>Importar ${rows.length} ${P}</button></div>`;
 }
 const impRefresh = () => { const b = $('#modal .mbox'); if (b) b.innerHTML = impHTML(); };
 A.impAbrir = () => { IMP = { step: 1 }; MODAL = { type: 'imp' }; openModal(impHTML(), true); };
@@ -3525,7 +3540,7 @@ CH.impMap = el => { IMP.map[el.dataset.k] = +el.value; impRefresh(); };
 CH.impUpd = el => { IMP.upd = el.checked; };
 CH.impRep = el => { IMP.rep = el.checked; impRefresh(); };
 A.impPlantilla = () => {
-  const rows = [['Producto', 'Categoría', 'Precio venta', 'Costo', 'Stock', 'Stock mínimo', 'Comanda'], ['Águila Original', 'Cervezas', '3500', '2083', '48', '24', 'No'], ['Michelada tradicional', 'Micheladas y cócteles', '8000', '5000', '', '', 'Sí']];
+  const rows = esPelu() ? [['Nombre', 'Categoría', 'Tipo', 'Precio', 'Duración (minutos)', 'Costo', 'Stock'], ['Manicura tradicional', 'Uñas', 'Servicio', '35000', '60', '', ''], ['Shampoo', 'Productos', 'Producto', '30000', '', '18000', '10']] : [['Producto', 'Categoría', 'Precio venta', 'Costo', 'Stock', 'Stock mínimo', 'Comanda'], ['Águila Original', 'Cervezas', '3500', '2083', '48', '24', 'No'], ['Michelada tradicional', 'Micheladas y cócteles', '8000', '5000', '', '', 'Sí']];
   const csv = '﻿' + rows.map(r => r.join(';')).join('\r\n');
   const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([csv], { type: 'text/csv;charset=utf-8' })); a.download = 'plantilla-productos.csv'; document.body.appendChild(a); a.click(); a.remove();
 };
@@ -3538,21 +3553,22 @@ A.impImportar = () => {
   const usadas = new Set();
   const getCat = name => {
     const nm = name || 'General', k = norm(nm).trim();
-    if (!catId[k]) catId[k] = DB.add('categorias', { nombre: nm, color: COLORS[orden % COLORS.length], orden: ++orden });
+    if (!catId[k]) catId[k] = DB.add('categorias', { nombre: nm, color: esPelu() ? COLORES_CAT_PELU[orden % COLORES_CAT_PELU.length] : COLORS[orden % COLORS.length], orden: ++orden });
     usadas.add(catId[k]); return catId[k];
   };
   let nNew = 0, nUpd = 0, po = prodAntes.length;
   rows.forEach(r => {
-    const d = { nombre: r.nombre, precio: r.precio, costo: r.costo, cocina: r.comanda, activo: true };
+    const d = { nombre: r.nombre, precio: r.precio, costo: r.costo, cocina: esPelu() ? false : r.comanda, activo: true };
+    if (esPelu()) { d.tipo = r.tipo; d.duracion = r.duracion; if (r.tipo === 'servicio') { d.controlStock = false; d.costo = r.costo || 0; } }
     if (IMP.map.opciones >= 0) d.opciones = r.opciones;
     if (IMP.map.porCaja >= 0) d.porCaja = r.porCaja;
-    if (r.stock != null) { d.controlStock = true; d.stock = r.stock; d.stockMin = r.stockMin || 0; }
+    if (r.stock != null && !(esPelu() && r.tipo === 'servicio')) { d.controlStock = true; d.stock = r.stock; d.stockMin = r.stockMin || 0; }
     if (r.existe) {
       if (!upd) { usadas.add(r.existe.categoriaId); return; }
       if (r.categoria) d.categoriaId = getCat(r.categoria); else usadas.add(r.existe.categoriaId);
       DB.update('productos', r.existe.id, d); nUpd++;
     } else {
-      if (r.stock == null) d.controlStock = false;
+      if (r.stock == null || (esPelu() && r.tipo === 'servicio')) d.controlStock = false;
       DB.add('productos', { ...d, categoriaId: getCat(r.categoria), orden: ++po }); nNew++;
     }
   });
@@ -3563,7 +3579,7 @@ A.impImportar = () => {
     catAntes.filter(c => !usadas.has(c.id)).forEach(c => DB.del('categorias', c.id));
   }
   DB.add('invmov', { productoId: '', nombre: `${nNew + nUpd} productos desde ${IMP.fileName}`, tipo: 'importacion', cant: 0, nota: `${nNew} nuevos, ${nUpd} actualizados`, usuario: S.user.nombre, fecha: now() });
-  logAct('inventario', `Importó ${nNew + nUpd} productos desde Excel (${nNew} nuevos, ${nUpd} actualizados${nDel ? ', ' + nDel + ' borrados' : ''})`);
+  logAct('inventario', `Importó ${nNew + nUpd} ${esPelu() ? 'servicios y productos' : 'productos'} desde Excel (${nNew} nuevos, ${nUpd} actualizados${nDel ? ', ' + nDel + ' borrados' : ''})`);
   closeModal(); S.invmovs = null; IMP = null;
   toast(`Importación lista · ${nNew} nuevos · ${nUpd} actualizados${nDel ? ' · ' + nDel + ' borrados' : ''}`, 'ok'); S.vCat = 'all'; S.catId = 'all'; S.prodCat = 'all'; render();
 };
@@ -3802,6 +3818,7 @@ const esPelu = () => !!S.cfg && S.cfg.tipo === 'peluqueria';
 const esServicio = p => !!p && p.tipo === 'servicio';
 const estilistas = () => S.usuarios.filter(u => u.activo && (u.atiende ?? u.rol === 'mesero'));
 const gUser = id => S.usuarios.find(u => u.id === id);
+const COLORES_CAT_PELU = ['#7a3b6e', '#b5577a', '#a9813e', '#5d8a7a', '#5a3d7a', '#4f5d75', '#c97b8e', '#6f7d3a', '#8a5a3c', '#5f5862', '#3e7f78', '#9c4a6b'];
 const COLORES_EST = ['#8a3b7f', '#3e7f78', '#b08440', '#c45a7a', '#4f5d95', '#6f7d3a', '#a0522d', '#5f5862'];
 const colorEst = id => { const i = estilistas().findIndex(u => u.id === id); return i < 0 ? '#868e96' : COLORES_EST[i % COLORES_EST.length]; };
 const hm2min = s => { const [h, m] = String(s || '0:0').split(':').map(Number); return (h || 0) * 60 + (m || 0); };
